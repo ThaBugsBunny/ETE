@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Campus food waste exchange",
+    "problemStatement": "Unused food from campus events and cafeterias is often thrown away even though students and community groups could use it.",
+    "description": "Create a simple platform where cafeterias and event organizers can post surplus food before it expires. Verified student groups and local community organizations can request and collect the available food.",
+    "domain": "Sustainability",
+    "technologies": ["React", "Node.js", "MongoDB", "QR Codes"],
+    "expectedImpact": "Reduce food waste, support community groups, and encourage more responsible campus events.",
+    "status": "Submitted"
+  },
+  {
+    "title": "Accessible campus navigation assistant",
+    "problemStatement": "Students with mobility or vision difficulties may struggle to find accessible routes between classrooms, offices, and facilities.",
+    "description": "Build a mobile-friendly campus map that highlights ramps, lifts, accessible entrances, tactile paths, and temporary route problems. Students can also report accessibility issues to the campus team.",
+    "domain": "Community",
+    "technologies": ["React", "Node.js", "MongoDB", "Maps API"],
+    "expectedImpact": "Make campus movement safer and more independent for students, staff, and visitors with accessibility needs.",
+    "status": "Under Review"
+  },
+  {
+    "title": "Peer mental wellness check-in rooms",
+    "problemStatement": "Students may feel stressed or isolated but do not always know where to find confidential and approachable support on campus.",
+    "description": "Create quiet check-in rooms managed by trained student volunteers and connected to the counselling department. Students can reserve a short session or find verified wellness resources through the platform.",
+    "domain": "Healthcare",
+    "technologies": ["React", "Express", "MongoDB", "JWT Authentication"],
+    "expectedImpact": "Improve awareness of support services and help students seek assistance earlier in a safe and welcoming environment.",
+    "status": "Approved"
+  }
+]
